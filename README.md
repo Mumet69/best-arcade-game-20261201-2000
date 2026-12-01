@@ -1,8 +1,10 @@
 # SALVAGE DRIFT — Core Harvest Arena
 
-![Node](https://img.shields.io/badge/node-%3E%3D22.18-brightgreen)
-![Playable](https://img.shields.io/badge/plays-offline%20in%20Chrome-blue)
-![License](https://img.shields.io/badge/license-MIT-yellow)
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/Mumet69/best-arcade-game-20261201-2000/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/Mumet69/best-arcade-game-20261201-2000/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+
+Entry for the make.fun bounty: https://make.fun/bounty/best-arcade-game-20261201-2000
 
 Pilot the salvage drone **MOTH-9** through a drifting minefield and harvest
 every flux core before the field closes in. Each wave throws more mines at
