@@ -1,0 +1,38 @@
+/* SALVAGE DRIFT — page chrome around the canvas. The game itself draws
+   everything (HUD included) on the canvas, so the page stays minimal. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #05060f;
+  overflow: hidden;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+#stage {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(120% 90% at 50% 0%, #0b1030 0%, #05060f 60%);
+}
+
+#game {
+  display: block;
+  width: 100vw;
+  height: calc(100vh - 30px);
+  cursor: crosshair;
+}
+
+#hint {
+  height: 30px;
+  line-height: 30px;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #5f6b8f;
+  user-select: none;
+  white-space: nowrap;
+}
